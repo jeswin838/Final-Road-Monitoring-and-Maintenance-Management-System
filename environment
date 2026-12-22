@@ -1,6 +1,6 @@
 # Database (Supabase)
 SUPABASE_URL=https://yhghhawgcbftvnrjpuzs.supabase.co
-SUPABASE_KEY=sb_secret_viQJ56-WOcXy29ZundViNA_rEleRdqQ
+SUPABASE_KEY=sb_secret_Z5XEGd8v6ouugKYQAUzCUg_Bd22QAxQ
 
 # External APIs (OpenRouteService)
 ORS_API_KEY=eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjU3Nzc4MDVhZWQwYTRkYjRiODQ1MTc3MDY2Y2JjZmNjIiwiaCI6Im11cm11cjY0In0=
