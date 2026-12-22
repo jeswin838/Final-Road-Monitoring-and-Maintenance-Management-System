@@ -1,0 +1,9 @@
+# Database (Supabase)
+SUPABASE_URL=https://yhghhawgcbftvnrjpuzs.supabase.co
+SUPABASE_KEY=sb_secret_viQJ56-WOcXy29ZundViNA_rEleRdqQ
+
+# External APIs (OpenRouteService)
+ORS_API_KEY=eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjU3Nzc4MDVhZWQwYTRkYjRiODQ1MTc3MDY2Y2JjZmNjIiwiaCI6Im11cm11cjY0In0=
+# Flask Configuration
+SECRET_KEY=pothole_secret_prod_2024
+FLASK_DEBUG=True
